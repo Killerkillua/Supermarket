@@ -1,0 +1,10 @@
+# IDE
+.idea/
+.vscode/
+
+# Build output
+out/
+
+# OS
+.DS_Store
+Thumbs.db
